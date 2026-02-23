@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة متجر أبجدية - دليلك الشامل لامتلاك مكتبتك الإلكترونية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E3A8A', // Blue 900
+                        secondary: '#3B82F6', // Blue 500
+                        accent: '#F59E0B', // Amber 500
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Tajawal', sans-serif; scroll-behavior: smooth; }
+        .gradient-bg { background: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white py-20 px-4 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight">امتلك مكتبتك الإلكترونية وضاعف مبيعاتك مع <span class="text-accent">أبجدية</span></h1>
+            <p class="text-xl md:text-2xl font-light mb-10 max-w-3xl mx-auto opacity-90">النظام المتكامل والأكثر تطوراً لبيع الكتب والمنتجات الرقمية. حوّل مكتبتك المحلية إلى علامة تجارية تصل لكل مكان على مدار الساعة.</p>
+            <a href="#pricing" class="bg-accent hover:bg-yellow-500 text-slate-900 font-bold py-4 px-10 rounded-full text-lg transition duration-300 shadow-lg inline-block">شاهد باقات الاشتراك والخصم الحصري</a>
+        </div>
+        <!-- Abstract Shapes -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-white opacity-10"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-blue-300 opacity-20"></div>
+    </header>
+
+    <!-- Section: Why Online Store? (Sales Impact) -->
+    <section class="py-20 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">كيف سيُغير المتجر الإلكتروني حجم مبيعاتك؟ <i class="fa-solid fa-chart-line text-accent"></i></h2>
+            <p class="text-lg text-slate-600">امتلاكك لموقع "أبجدية" لا يعني فقط التواجد على الإنترنت، بل يعني فتح فرع جديد يحقق لك مبيعات مضاعفة.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition">
+                <div class="w-16 h-16 bg-blue-100 text-secondary rounded-full flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-earth-americas"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">تجاوز الحدود الجغرافية</h3>
+                <p class="text-slate-600">لن تقتصر مبيعاتك على أبناء حيك أو مدينتك. من خلال المتجر، يمكن لأي شخص في السعودية أو العالم تصفح كتبك وطلبها في أي وقت، مما يضاعف الشريحة المستهدفة آلاف المرات.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition">
+                <div class="w-16 h-16 bg-blue-100 text-secondary rounded-full flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">متجر مفتوح 24/7</h3>
+                <p class="text-slate-600">لا يوجد إغلاق في نهاية اليوم! عملائك يستطيعون التسوق ليلاً، في العطلات، وفي أي وقت. المبيعات تتم بينما أنت نائم، والنظام يتكفل باستلام الطلبات والدفع آلياً.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-lg transition">
+                <div class="w-16 h-16 bg-blue-100 text-secondary rounded-full flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">بناء قاعدة بيانات العملاء</h3>
+                <p class="text-slate-600">في المكتبة التقليدية، يشتري العميل ويرحل. في متجرك الإلكتروني، يتم تسجيل اسمه، رقمه، وإيميله، مما يسمح لك بالتواصل معه لاحقاً وإغرائه بعروض جديدة ليعود للشراء مرات عديدة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Marketing Tutorial -->
+    <section class="py-20 px-4 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="التسويق الرقمي" class="rounded-2xl shadow-xl">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">كيف تقوم بتسويق متجرك لتنفجر المبيعات؟ <i class="fa-solid fa-bullhorn text-accent"></i></h2>
+                    <p class="text-lg text-slate-600 mb-8">استلامك للمتجر هو الخطوة الأولى، وإليك خارطة الطريق المضمونة لنشره وزيادة مبيعاتك:</p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center font-bold">1</span>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">استغلال شبكات التواصل (فيسبوك، انستغرام، تيك توك)</h4>
+                                <p class="text-slate-600 font-light">قم بربط المتجر بـ "Facebook Pixel". أطلق حملات إعلانية بتكلفة بسيطة تستهدف "المهتمين بالقراءة". والأهم: إطلاق حملة (إعادة استهداف) لمن أضاف كتباً للسلة ولم يكمل الشراء بتقديم خصم مغري ليعود.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center font-bold">2</span>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">عروض الفلاش والكوبونات القوية</h4>
+                                <p class="text-slate-600 font-light">اصنع حالة من "الاستعجال" (FOMO). من خلال لوحة تحكمك، قم بإنشاء كود خصم حصري لمدة 24 ساعة، وانشره في منصاتك: "خصم 20٪ اليوم فقط على كل الكتب التاريخية باستخدام الكود X".</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-accent text-white flex items-center justify-center font-bold">3</span>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">ميزة "الشحن المجاني" المغرية</h4>
+                                <p class="text-slate-600 font-light">يتميز متجر أبجدية بشريط تقدم ذكي يخبر العميل "أضف بـ 50 ريال إضافية لتحصل على الشحن مجاناً". استخدم هذه الميزة في إعلاناتك، فهي ترفع (متوسط قيمة الطلب) بشكل مخيف، حيث يضيف العميل كتباً أكثر تجنباً لدفع الشحن!</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Store Layout and Frontend Features -->
+    <section class="py-20 px-4 bg-slate-50 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">تنظيم الموقع وتجربة التسوق (واجهة المتجر) <i class="fa-solid fa-store text-accent"></i></h2>
+            <p class="text-lg text-slate-600 mb-10">واجهة مصممة بعناية فائقة لتسهيل وصول العميل للكتاب الذي يريده بسرعة وسهولة.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                <!-- صورة تصفح المنتجات -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md border border-slate-200">
+                    <img src="/images/marketing/storefront_products.png" alt="تصفح المنتجات وفلاتر البحث" class="w-full h-full object-contain bg-white transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 flex flex-col justify-end translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+                        <h4 class="text-white font-bold text-sm">تصفية وبحث مرن</h4>
+                    </div>
+                </div>
+                
+                <!-- صورة السلة الجانبية -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md border border-slate-200">
+                    <img src="/images/marketing/storefront_side_cart.png" alt="السلة الجانبية السريعة" class="w-full h-full object-contain bg-white transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 flex flex-col justify-end translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+                        <h4 class="text-white font-bold text-sm">سلة جانبية سريعة (AJAX)</h4>
+                    </div>
+                </div>
+
+                <!-- صورة صفحة إتمام الطلب الشاملة (Checkout) -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md border border-slate-200">
+                    <img src="/images/marketing/storefront_checkout.png" alt="صفحة إتمام الشراء، الدفع، تمارا، وتابي" class="w-full h-full object-contain bg-white transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 flex flex-col justify-end translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+                        <h4 class="text-white font-bold text-sm">إتمام شراء سريع ومتعدد الخيارات</h4>
+                    </div>
+                </div>
+
+                <!-- صورة تفاصيل الطلب -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md border border-slate-200 md:col-span-2 lg:col-span-3 max-w-2xl mx-auto w-full">
+                    <img src="/images/marketing/storefront_order_details.png" alt="تفاصيل الطلب للعميل" class="w-full h-full object-contain bg-white transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 to-transparent p-4 flex flex-col justify-end translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+                        <h4 class="text-white font-bold text-sm">متابعة دقيقة لكل طلب</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <i class="fa-solid fa-mobile-screen text-3xl text-primary mt-1"></i>
+                <div>
+                    <h3 class="text-xl font-bold mb-2">تصميم متجاوب بالكامل وجذاب</h3>
+                    <p class="text-slate-600">شكل المتجر يتماشى أوتوماتيكياً سواء تم فتحه من الجوال (وهو الأغلب) أو الآيباد أو الكمبيوتر، مع دعم كامل للغتين العربية والإنجليزية، وتصميم "بريميوم" يزيد من ثقة العميل.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <i class="fa-solid fa-filter text-3xl text-primary mt-1"></i>
+                <div>
+                    <h3 class="text-xl font-bold mb-2">فلاتر وأقسام ذكية</h3>
+                    <p class="text-slate-600">الكتب مقسمة بأنظمة وتصنيفات عالية الدقة. يمكن للعميل تصفية الكتب عبر (المؤلف، المترجم، دار النشر، السعر، وسنة النشر) في ثوان معدودة.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <i class="fa-solid fa-cart-shopping text-3xl text-primary mt-1"></i>
+                <div>
+                    <h3 class="text-xl font-bold mb-2">سلة المشـتريات الجانبية السريعة (Side Cart)</h3>
+                    <p class="text-slate-600">يستطيع العميل إضافة المنتجات للسلة ورؤية محتوياتها بضغطة واحدة دون مغادرة الصفحة أو الانقطاع عن التصفح، مما يعطيه تجربة تسوق سلسة جداً (AJAX).</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <i class="fa-solid fa-credit-card text-3xl text-primary mt-1"></i>
+                <div>
+                    <h3 class="text-xl font-bold mb-2">صفحة إتمام شراء (Checkout) موثوقة وسريعة</h3>
+                    <p class="text-slate-600">صفحة الدفع مقسمة باحترافية وتدعم جميع أنظمة الدفع السعودية (مدى، Apple Pay، والبطاقات الائتمانية) عبر ربط فوري وآمن. إذا كانت المنتجات "رقمية (PDF)" مثلاً، يختفي طلب عنوان الشحن تلقائياً.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4 border-l-4 border-l-accent">
+                <i class="fa-solid fa-calendar-check text-3xl text-primary mt-1"></i>
+                <div>
+                    <h3 class="text-xl font-bold mb-2 text-primary">تمكين الدفع بالتقسيط (تمارا وتابي)</h3>
+                    <p class="text-slate-600">وفر لعملائك في السعودية خيارات "اشتري الآن وادفع لاحقاً". الموقع يدعم دمج "تمارا" و"تابي" بشكل كامل، مما يرفع نسبة إكمال الشراء بنسبة تصل إلى 40% من خلال منح العميل مرونة مالية فورية.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <i class="fa-solid fa-coins text-3xl text-primary mt-1"></i>
+                <div>
+                    <h3 class="text-xl font-bold mb-2">نظام ولاء ومكافآت (Loyalty Points)</h3>
+                    <p class="text-slate-600">نظام ذكي يشجع العملاء على الولاء لعلامتك التجارية. يكسب العميل نقاطاً مقابل كل عملية شراء، ويمكنه استبدالها بخصومات فورية في الطلبات القادمة، مما يضمن لك "عميلاً مستداماً".</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Admin Dashboard Details -->
+    <section class="py-20 px-4 bg-primary text-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">غرفة العمليات المركزية (لوحة التحكم) <i class="fa-solid fa-gauge-high text-accent"></i></h2>
+                <p class="text-lg text-blue-200 mb-10">الداشبورد الأقوى لإدارة كل زاوية في عملك بلمسات بسيطة وتحليلات دقيقة.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 max-w-6xl mx-auto">
+                    <!-- الصورة الرئيسية -->
+                    <div class="group relative overflow-hidden rounded-2xl shadow-2xl border-4 border-blue-700/50 md:col-span-2 lg:col-span-3">
+                        <img src="/images/marketing/dashboard_1.png" alt="لوحة تحكم المتجر والتجارة الإلكترونية" class="w-full h-full object-cover object-top transform group-hover:scale-102 transition duration-500">
+                    </div>
+                    
+                    <!-- صور إضافية مصغرة -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg border-2 border-blue-700/30 mix-blend-luminosity hover:mix-blend-normal transition duration-500">
+                        <img src="/images/marketing/dashboard_2.png" alt="إدارة العروض" class="w-full h-full object-cover object-left transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg border-2 border-blue-700/30 mix-blend-luminosity hover:mix-blend-normal transition duration-500">
+                        <img src="/images/marketing/dashboard_3.png" alt="إدارة الطلبات المتطورة" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg border-2 border-blue-700/30 mix-blend-luminosity hover:mix-blend-normal transition duration-500">
+                        <img src="/images/marketing/dashboard_4.png" alt="إعدادات وسائل الدفع" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg border-2 border-blue-700/30 mix-blend-luminosity hover:mix-blend-normal transition duration-500">
+                        <img src="/images/marketing/dashboard_5.png" alt="إعدادات الشحن" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg border-2 border-blue-700/30 md:col-span-2 lg:col-span-1 max-w-2xl mx-auto w-full mix-blend-luminosity hover:mix-blend-normal transition duration-500">
+                        <img src="/images/marketing/dashboard_6.png" alt="إضافة الحسابات البنكية" class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-500">
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-blue-800 bg-opacity-50 p-6 rounded-xl border border-blue-700">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-accent"><i class="fa-solid fa-chart-pie"></i> الإحصائيات والتقارير المحاسبية</h3>
+                    <ul class="text-blue-100 space-y-2 text-sm">
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> إحصائيات المبيعات اليومية والشهرية.</li>
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> توزيع طرق الدفع (بطاقة، Apple Pay، تابي، تمارا).</li>
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> تتبع كامل للإيرادات والمبالغ المعلقة.</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-blue-800 bg-opacity-50 p-6 rounded-xl border border-blue-700">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-accent"><i class="fa-solid fa-cubes"></i> إدارة المنتجات والمخزون</h3>
+                    <ul class="text-blue-100 space-y-2 text-sm">
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> إضافة لا نهائية للمنتجات المادية والرقمية.</li>
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> استيراد (CSV) رفع آلاف المنتجات بضغطة.</li>
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> تقييم مخزون مالي وتتبع حركات دخول/خروج الكتب بالتاريخ والموظف.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-800 bg-opacity-50 p-6 rounded-xl border border-blue-700">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-accent"><i class="fa-solid fa-truck-fast"></i> الشحن وخصائص المتجر</h3>
+                    <ul class="text-blue-100 space-y-2 text-sm">
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> حساب أسعار الشحن بالوزن تلقائياً.</li>
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> إدارة البنرات (الصور الإعلانية) وصلاحيات الموظفين.</li>
+                        <li><i class="fa-solid fa-check text-green-400 ml-1"></i> إنشاء كوبونات تخفيض معقدة ومخصصة لدعم خططك التسويقية.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Section: Shipping Partners -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-2xl md:text-3xl font-bold text-primary mb-10">شركاء الشحن واللوجستيات <i class="fa-solid fa-truck-ramp-box text-accent"></i></h2>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-truck-fast text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">Aramex</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-box-open text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">SMSA</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-building-flag text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">SPL</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-bolt text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">J&T Express</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-vault text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">RedBox</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-globe text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">iMile</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i class="fa-solid fa-moped text-4xl text-slate-700"></i>
+                    <span class="font-bold text-slate-600">Zajil</span>
+                </div>
+            </div>
+            <p class="mt-10 text-slate-500 text-sm italic">والعديد من خيارات الشحن المحلية والدولية الأخرى المتكاملة مع متجرك</p>
+        </div>
+    </section>
+
+    <!-- Section: Pricing -->
+    <section id="pricing" class="py-24 px-4 bg-slate-50 relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute top-0 w-full h-1/2 bg-blue-100 opacity-50 transform -skew-y-3 z-0"></div>
+        
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <!-- Added label for offer -->
+                <span class="bg-green-100 text-green-800 text-sm font-bold px-4 py-1 rounded-full mb-4 inline-block tracking-wider uppercase">عرض الفتح القوي - خصم 30% لفترة محدودة</span>
+                <h2 class="text-3xl md:text-5xl font-black text-primary mt-4 mb-4">باقات الاشتراك والتأسيس <i class="fa-solid fa-tag text-accent"></i></h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">اختر الخطة التي تناسب حجم نشاطك وابدأ باستقبال طلباتك بكل احترافية، شاملة الخصم الحالي وتجهيز الموقع من الصفر.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Plan 2 (Commission based - cheaper upfront) -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100 relative mb-8 md:mb-0 hover:border-secondary transition">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-2">الباقة الأساسية (مع عمولة تشغيل)</h3>
+                    <p class="text-slate-500 mb-6 font-light">مثالية للبدايات وتقليل التكلفة الأولية للتأسيس.</p>
+                    
+                    <div class="mb-6 flex flex-col justify-center items-center py-4 bg-slate-50 rounded-xl">
+                        <span class="text-slate-400 line-through text-lg font-bold mb-1">كان: 715 ريال / سنوي</span>
+                        <div class="flex items-end gap-2 text-primary">
+                            <span class="text-5xl font-black">500</span>
+                            <span class="text-xl font-bold pb-1">ريال / سنوي</span>
+                        </div>
+                        <span class="text-accent text-sm font-bold mt-2">وفر 215 ريال (خصم 30٪)</span>
+                    </div>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-secondary"></i> <span class="text-slate-700 font-medium">حجز نطاق (Domain) رسمي باسم مكتبتك</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-secondary"></i> <span class="text-slate-700 font-medium">رفع عدد لا نهائي من الأصناف والمنتجات</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-secondary"></i> <span class="text-slate-700 font-medium">دعم فني مستمر 24 ساعة أول سنة</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-secondary"></i> <span class="text-slate-700 font-medium">تدريب كامل على استخدام لوحة التحكم</span></li>
+                        <li class="flex items-center gap-3 opacity-90"><i class="fa-solid fa-percentage text-slate-400"></i> <span class="text-red-500 font-bold bg-red-50 px-2 py-1 rounded">يُضاف 1% عمولة من إجمالي كل طلب يتم في المتجر</span></li>
+                    </ul>
+
+                    <button onclick="openModal('الباقة الأساسية')" class="w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-4 rounded-xl transition shadow-lg">اشترك في الباقة الأساسية</button>
+                </div>
+
+                <!-- Plan 1 (Flat fee - Recommended) -->
+                <div class="bg-gradient-to-br from-primary to-blue-800 rounded-3xl p-8 shadow-2xl relative transform md:-translate-y-4 border border-blue-400 font-white text-white">
+                    <!-- Ribbon -->
+                    <div class="absolute top-0 left-0 bg-accent text-primary font-bold px-4 py-1 rounded-br-xl rounded-tl-3xl text-sm">الباقة المُفضلة ★</div>
+                    
+                    <h3 class="text-2xl font-bold mb-2">الباقة الاحترافية (بدون آي عمولات)</h3>
+                    <p class="text-blue-200 mb-6 font-light">لأصحاب المتاجر الطامحين لتحقيق حجم مبيعات ضخم واحتفاظ بكامل أرباحهم.</p>
+                    
+                    <div class="mb-6 flex flex-col justify-center items-center py-4 bg-white/10 rounded-xl backdrop-blur-sm border border-white/20">
+                        <span class="text-blue-200 line-through text-lg font-bold mb-1">كان: 1,429 ريال / سنوي</span>
+                        <div class="flex items-end gap-2 text-white">
+                            <span class="text-5xl font-black text-accent drop-shadow-md">1,000</span>
+                            <span class="text-xl font-bold pb-1 drop-shadow-md">ريال / سنوي</span>
+                        </div>
+                        <span class="bg-accent text-slate-900 px-3 py-1 rounded-full text-xs font-black mt-3">وفر 429 ريال (خصم 30٪)</span>
+                    </div>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-accent"></i> <span class="font-medium">كل مميزات الباقة الأساسية</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-accent"></i> <span class="font-medium">حجز نطاق (Domain) رسمي باسم مكتبتك</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-accent"></i> <span class="font-medium">رفع عدد لا نهائي من الأصناف والمنتجات</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-accent"></i> <span class="font-medium">دعم فني مستمر 24 ساعة أول سنة</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-accent"></i> <span class="font-medium">تدريب كامل على استخدام لوحة التحكم</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-star text-yellow-300"></i> <span class="text-yellow-300 font-bold bg-white/10 px-2 py-1 rounded border border-yellow-400/30">0% عمولة على المبيعات (أرباحك لك بالكامل)</span></li>
+                    </ul>
+
+                    <button onclick="openModal('الباقة الاحترافية')" class="w-full bg-accent hover:bg-yellow-500 text-slate-900 font-black py-4 rounded-xl transition shadow-[0_0_20px_rgba(245,158,11,0.4)]">التسجيل في الباقة الاحترافية</button>
+                </div>
+            </div>
+            
+            <p class="text-center mt-8 text-slate-500 text-sm">* الأسعار المتبقية تشمل خصم 30% لفترة محدودة وقد تتغير لاحقاً.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 text-center border-t border-slate-800">
+        <p>متجر أبجدية - صُنع ليرتقي بتجارة الكتب رقمياً &copy; 2026</p>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="fixed inset-0 z-50 hidden bg-slate-900 bg-opacity-50 flex items-center justify-center backdrop-blur-sm transition-opacity opacity-0 duration-300">
+        <div class="bg-white rounded-2xl w-full max-w-md mx-4 p-8 relative shadow-2xl transform scale-95 transition-transform duration-300">
+            <!-- Close Button -->
+            <button onclick="closeModal()" type="button" class="absolute top-4 left-4 text-slate-400 hover:text-slate-700">
+                <i class="fa-solid fa-xmark text-2xl"></i>
+            </button>
+            
+            <div class="text-center mb-6">
+                <h3 class="text-2xl font-bold text-primary mb-2">تأكيد حجز الباقة</h3>
+                <p class="text-slate-600 font-light text-sm" id="modalPlanNameText">سيتم التواصل معك فور تأكيد الحجز</p>
+            </div>
+
+            <form id="reservationForm" class="space-y-4">
+                <!-- FormSubmit Configuration -->
+                <input type="hidden" name="_subject" value="طلب اشتراك جديد في منصة أبجدية!">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                
+                <input type="hidden" id="planInput" name="الباقة_المختارة" value="">
+                
+                <div>
+                    <label class="block text-slate-700 font-bold mb-2 text-sm">الاسم الكريم</label>
+                    <input type="text" name="الاسم" required class="w-full border border-slate-300 px-4 py-3 rounded-xl focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition" placeholder="اكتب اسمك هنا">
+                </div>
+
+                <div>
+                    <label class="block text-slate-700 font-bold mb-2 text-sm">رقم الجوال (واتساب)</label>
+                    <input type="tel" name="رقم_الجوال" required class="w-full border border-slate-300 px-4 py-3 rounded-xl focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition text-left" dir="ltr" placeholder="05XXXXXXXX">
+                </div>
+
+                <div>
+                    <label class="block text-slate-700 font-bold mb-2 text-sm">النشاط التجاري</label>
+                    <input type="text" name="النشاط" required class="w-full border border-slate-300 px-4 py-3 rounded-xl focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition" placeholder="مثال: بيع كتب ورقية، منتجات رقمية، عطور...">
+                </div>
+
+                <div>
+                    <label class="block text-slate-700 font-bold mb-2 text-sm">استفسار أو رسالة إضافية (اختياري)</label>
+                    <textarea name="الرسالة" rows="3" class="w-full border border-slate-300 px-4 py-3 rounded-xl focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition resize-none" placeholder="اكتب رسالتك هنا..."></textarea>
+                </div>
+
+                <div id="formMessage" class="hidden text-center text-sm font-bold p-3 rounded-xl"></div>
+
+                <button id="submitBtn" type="submit" class="w-full bg-primary hover:bg-blue-800 text-white font-bold py-4 rounded-xl transition shadow-lg mt-4 flex items-center justify-center gap-2">
+                    <span id="submitText">إرسال طلب الحجز</span>
+                    <i id="submitIcon" class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script to handle modal and AJAX form submission -->
+    <script>
+        const modal = document.getElementById('reservationModal');
+        const planInput = document.getElementById('planInput');
+        const modalPlanNameText = document.getElementById('modalPlanNameText');
+        const reservationForm = document.getElementById('reservationForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const submitText = document.getElementById('submitText');
+        const submitIcon = document.getElementById('submitIcon');
+        const formMessage = document.getElementById('formMessage');
+
+        function openModal(planName) {
+            planInput.value = planName;
+            modalPlanNameText.textContent = `أنت على وشك حجز [ ${planName} ]`;
+            
+            // Reset form state
+            reservationForm.reset();
+            formMessage.classList.add('hidden');
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+            submitText.textContent = 'إرسال طلب الحجز';
+            submitIcon.className = 'fa-solid fa-paper-plane';
+
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.children[0].classList.remove('scale-95');
+                modal.children[0].classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modal.children[0].classList.remove('scale-100');
+            modal.children[0].classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Handle form submission via AJAX
+        reservationForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent normal redirect
+
+            // Show loading state
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+            submitText.textContent = 'جاري الإرسال...';
+            submitIcon.className = 'fa-solid fa-spinner fa-spin';
+            formMessage.classList.add('hidden');
+
+            const formData = new FormData(reservationForm);
+
+            // Important: adding _ajax header for FormSubmit
+            fetch('https://formsubmit.co/ajax/s2yedftouh@gmail.com', {
+                method: 'POST',
+                body: formData,
+            })
+            .then(response => response.json())
+            .then(data => {
+                if(data.success) {
+                    // Show success message
+                    formMessage.textContent = 'تم إرسال طلبك بنجاح! سنتواصل معك قريباً.';
+                    formMessage.className = 'text-center text-sm font-bold p-3 rounded-xl bg-green-100 text-green-800 mt-4 block';
+                    
+                    // Change button back and disable
+                    submitText.textContent = 'تم الإرسال';
+                    submitIcon.className = 'fa-solid fa-check';
+                    
+                    // Close modal automatically after 3 seconds
+                    setTimeout(() => {
+                        closeModal();
+                    }, 3000);
+                } else {
+                    throw new Error('Form submission failed');
+                }
+            })
+            .catch(error => {
+                // Show error message
+                formMessage.textContent = 'حدث خطأ أثناء الإرسال، يرجى المحاولة مرة أخرى.';
+                formMessage.className = 'text-center text-sm font-bold p-3 rounded-xl bg-red-100 text-red-800 mt-4 block';
+                
+                // Reset button so user can try again
+                submitBtn.disabled = false;
+                submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+                submitText.textContent = 'إرسال طلب الحجز';
+                submitIcon.className = 'fa-solid fa-paper-plane';
+            });
+        });
+
+    </script>
+
+</body>
+</html>
